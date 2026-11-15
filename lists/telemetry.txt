@@ -6,3 +6,8 @@
 ||adobedtm.com^
 ||onezapp.com^
 ||telemetry.api.bbci.co.uk ^
+
+# Roblox
+||ecsv2.roblox.com^
+||metrics.roblox.com^
+||client-telemetry.roblox.com^

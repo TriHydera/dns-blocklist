@@ -26,24 +26,24 @@ Find the sources in the `lists` folder or click on the link
 
 ### Big Tech
 
-- [Amazon](./lists/amazon.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Famazon.txt?style=plastic)
+- [Amazon](./lists/amazon.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Famazon.txt?style=plastic)
 
-- [Google](./lists/google.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Fgoogle.txt?style=plastic)
+- [Google](./lists/google.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fgoogle.txt?style=plastic)
 
-- [Google APIs](./lists/google-apis.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Fgoogle-apis.txt?style=plastic)
+- [Google APIs](./lists/google-apis.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fgoogle-apis.txt?style=plastic)
 
-- [Microsoft](./lists/microsoft.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Fmicrosoft.txt?style=plastic)
+- [Microsoft](./lists/microsoft.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fmicrosoft.txt?style=plastic)
 
-- [Samsung](./lists/samsung.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Fsamsung.txt?style=plastic)
+- [Samsung](./lists/samsung.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fsamsung.txt?style=plastic)
 
 ### Misc
 
-- [Misc](./lists/misc.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Fmisc.txt?style=plastic)
+- [Misc](./lists/misc.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fmisc.txt?style=plastic)
 
-- [Bad / Abused TLDs](./lists/abused-tlds.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Fabused-tlds.txt?style=plastic)
+- [Bad / Abused TLDs](./lists/abused-tlds.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fabused-tlds.txt?style=plastic)
 
-- [Telemetry](./lists/adult.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Fadult.txt?style=plastic) - [[Source]](https://www.familyorbit.com/blog/list-of-inappropriate-websites-to-block)
+- [Telemetry](./lists/adult.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fadult.txt?style=plastic) - [[Source]](https://www.familyorbit.com/blog/list-of-inappropriate-websites-to-block)
 
-- [Telemetry](./lists/telemetry.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Ftelemetry.txt?style=plastic)
+- [Telemetry](./lists/telemetry.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Ftelemetry.txt?style=plastic)
 
-- [Allow List](./lists/allowlist.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/src%2Flists%2Fallowlist.txt?style=plastic)
+- [Allow List](./lists/allowlist.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fallowlist.txt?style=plastic)

@@ -2,9 +2,9 @@
 ! Description: Blocks a few Big Tech domains and some other junk.
 ! Home: https://github.com/TriHydera/dns-blocklist
 ! License: https://github.com/TriHydera/dns-blocklist/blob/master/LICENSE
-! Last modified: Fri Oct 02 2026
-| Expires: 30 days
-! Count: 216
+! Last modified: Sun Nov 15 2026
+| Expires: 14 days
+! Count: 227
 !
 ||unagi.amazon.com^
 ||unagi-*.amazon.com^
@@ -14,14 +14,22 @@
 ||todo-ta-g7g.amazon.com^
 ||msh.amazon.com^
 @@||aax-eu-zaz.amazon.co.uk^
-||api.amazonalexa.com^
 ||eu-api-alexa.amazon.co.uk^
 ||eu-bob-dispatch-prod-alexa.amazon.co.uk^
+||minerva.devices.a2z.com^
+||amazonsilk.com^
 ||alexa.amazon.co.uk^
 ||alexa.amazon.com^
+||amazonalexa.com^
 ||alexa-comms-mobile-service.amazon.com^
 ||alexa-comms-mobile-service-na.amazon.com^
 ||alexa-mobile.amazon.dev^
+||alexa-hybrid-interaction-log-config-prod-na.s3.amazonaws.com^
+||alexa-mobile-analytics-configuration-prod.s3.amazonaws.com^
+||alexa-mobile-analytics-configuration-prod.s3.us-east-1.amazonaws.com^
+||fire-card.devices.a2z.com^
+||unagi.amazon.co.uk^
+||ktpx-eu.amazon.com^
 ||crashlytics.com^
 ||metric.gstatic.com^
 ||googlesyndication.com^
@@ -111,6 +119,9 @@
 ||adobedtm.com^
 ||onezapp.com^
 ||telemetry.api.bbci.co.uk ^
+||ecsv2.roblox.com^
+||metrics.roblox.com^
+||client-telemetry.roblox.com^
 ||omegle.com^
 ||chatroulette.com^
 ||tinychat.com^

@@ -1,6 +1,6 @@
 
 const path = require('path')
-const { writeFileSync, readFileSync, readdirSync, readdir } = require('fs')
+const { writeFileSync, readFileSync, readdirSync } = require('fs')
 var shields = require('shields-lightweight');
 
 // =====================================================================
@@ -19,7 +19,7 @@ function headerContents(ruleCount) {
 ! Home: https://github.com/TriHydera/dns-blocklist
 ! License: https://github.com/TriHydera/dns-blocklist/blob/master/LICENSE
 ! Last modified: ${new Date().toDateString()}
-| Expires: 30 days
+| Expires: 14 days
 ! Count: ${ruleCount}
 !`
 
