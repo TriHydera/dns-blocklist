@@ -1,0 +1,24 @@
+# Amazon/Alexa/FireTV
+||andr-25-aftkmst12-641002610.api.amazonvideo.com^
+||api.eu.amazonalexa.com^
+||arcus-uswest.amazon.com^
+||aviary.amazon.*^
+||avs-alexa-19-eu.amazon.com^
+||dcape-na.amazon.com^
+||dp-gw-na.amazon.com^
+||mads-*.amazon.com^
+||mas-ext-*.amazon.com^
+||o2r2hew432.execute-api.us-east-1.amazonaws.com^
+||prod.amazoncrl.com^
+||appstore-tv-prod-na.amazon.com^
+||dp-discovery-na-ext.amazon.com^
+||todo-ta-g7g.amazon.com^
+
+# https://github.com/Perflyst/PiHoleBlocklist/issues/136
+||msh.amazon.co.uk^
+
+# Devices
+||a2z.com^
+
+# Services
+||device-messaging-na.amazon.com^

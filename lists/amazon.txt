@@ -2,10 +2,6 @@
 ||unagi.amazon.com^
 ||unagi-*.amazon.com^
 ||amazonsilk.com^
-||a2z.com^
-||device-messaging-na.amazon.com^
-||todo-ta-g7g.amazon.com^
-||msh.amazon.com^
 
 # Amazon (Unblock)
 @@||aax-eu-zaz.amazon.co.uk^
@@ -15,7 +11,8 @@
 ||eu-bob-dispatch-prod-alexa.amazon.co.uk^
 
 ||minerva.devices.a2z.com^
-||amazonsilk.com^
+
+||mas-ext-*.amazon.com^
 
 # Alexa
 ||alexa.amazon.co.uk^
@@ -34,3 +31,14 @@
 ||fire-card.devices.a2z.com^
 ||unagi.amazon.co.uk^
 ||ktpx-eu.amazon.com^
+
+# Telemetry
+||sessions.feniks-bugsnag.amazonfiretvapp.com^
+||kinesis.us-east-1.amazonaws.com^
+
+# Ads
+||actionable-video-ads.advertising.amazon.dev^
+||track.pixel.prod-eu.turntable.sonic.advertising.amazon.dev^
+||track.prod-eu.turntable.sonic.advertising.amazon.dev^
+||track.pixel.prod-na.turntable.sonic.advertising.amazon.dev^
+||track.prod-na.turntable.sonic.advertising.amazon.dev^

@@ -9,3 +9,10 @@
 ||samsungcloudplatform.com^
 ||samsung-gamelauncher.com^
 ||samsungiotcloud.com^
+
+||log-1.samsungacr.com^
+||log-2.samsungacr.com^
+||log-3.samsungacr.com^
+
+# https://www.reddit.com/r/pihole/comments/c8u0la/if_you_have_a_smart_tv_of_any_kind_be_sure_to_add
+||sas.samsung*.com^

@@ -11,3 +11,15 @@
 ||ecsv2.roblox.com^
 ||metrics.roblox.com^
 ||client-telemetry.roblox.com^
+||ephemeralcounters.api.roblox.com^
+
+# Cookie Pop-ups
+# https://github.com/Perflyst/PiHoleBlocklist/issues/155
+||my.onetrust.com^
+||geolocation.onetrust.com^
+||mobile-data.onetrust.io^
+
+# Disney+
+# https://github.com/Perflyst/PiHoleBlocklist/issues/132
+||sanalytics.disneyplus.com^
+||disney.my.sentry.io^

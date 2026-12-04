@@ -28,6 +28,8 @@ Find the sources in the `lists` folder or click on the link
 
 - [Amazon](./lists/amazon.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Famazon.txt?style=plastic)
 
+- [Amazon](./lists/amazon-extra.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Famazon-extra.txt?style=plastic) - Not included in main list
+
 - [Google](./lists/google.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fgoogle.txt?style=plastic)
 
 - [Google APIs](./lists/google-apis.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fgoogle-apis.txt?style=plastic)

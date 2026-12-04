@@ -12,3 +12,7 @@
 
 # Ads
 ||fitlivelywhup.com^
+
+# Regex
+# https://github.com/Perflyst/PiHoleBlocklist/issues/118
+||device-metrics^

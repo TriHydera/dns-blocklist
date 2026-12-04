@@ -2,22 +2,18 @@
 ! Description: Blocks a few Big Tech domains and some other junk.
 ! Home: https://github.com/TriHydera/dns-blocklist
 ! License: https://github.com/TriHydera/dns-blocklist/blob/master/LICENSE
-! Last modified: Sun Nov 15 2026
+! Last modified: Fri Dec 04 2026
 | Expires: 14 days
-! Count: 227
+! Count: 241
 !
 ||unagi.amazon.com^
 ||unagi-*.amazon.com^
 ||amazonsilk.com^
-||a2z.com^
-||device-messaging-na.amazon.com^
-||todo-ta-g7g.amazon.com^
-||msh.amazon.com^
 @@||aax-eu-zaz.amazon.co.uk^
 ||eu-api-alexa.amazon.co.uk^
 ||eu-bob-dispatch-prod-alexa.amazon.co.uk^
 ||minerva.devices.a2z.com^
-||amazonsilk.com^
+||mas-ext-*.amazon.com^
 ||alexa.amazon.co.uk^
 ||alexa.amazon.com^
 ||amazonalexa.com^
@@ -30,6 +26,13 @@
 ||fire-card.devices.a2z.com^
 ||unagi.amazon.co.uk^
 ||ktpx-eu.amazon.com^
+||sessions.feniks-bugsnag.amazonfiretvapp.com^
+||kinesis.us-east-1.amazonaws.com^
+||actionable-video-ads.advertising.amazon.dev^
+||track.pixel.prod-eu.turntable.sonic.advertising.amazon.dev^
+||track.prod-eu.turntable.sonic.advertising.amazon.dev^
+||track.pixel.prod-na.turntable.sonic.advertising.amazon.dev^
+||track.prod-na.turntable.sonic.advertising.amazon.dev^
 ||crashlytics.com^
 ||metric.gstatic.com^
 ||googlesyndication.com^
@@ -89,6 +92,10 @@
 ||samsungcloudplatform.com^
 ||samsung-gamelauncher.com^
 ||samsungiotcloud.com^
+||log-1.samsungacr.com^
+||log-2.samsungacr.com^
+||log-3.samsungacr.com^
+||sas.samsung*.com^
 ||.top^
 ||.cn^
 ||.su^
@@ -112,6 +119,7 @@
 ||qq.com^
 ||pnp.aptoide.com^
 ||fitlivelywhup.com^
+||device-metrics^
 ||flurry.com^
 ||app-errors.overwolf.com^
 ||analyticsnew.overwolf.com^
@@ -122,6 +130,12 @@
 ||ecsv2.roblox.com^
 ||metrics.roblox.com^
 ||client-telemetry.roblox.com^
+||ephemeralcounters.api.roblox.com^
+||my.onetrust.com^
+||geolocation.onetrust.com^
+||mobile-data.onetrust.io^
+||sanalytics.disneyplus.com^
+||disney.my.sentry.io^
 ||omegle.com^
 ||chatroulette.com^
 ||tinychat.com^
