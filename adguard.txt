@@ -4,7 +4,7 @@
 ! License: https://github.com/TriHydera/dns-blocklist/blob/master/LICENSE
 ! Last modified: Fri Dec 04 2026
 | Expires: 14 days
-! Count: 241
+! Count: 244
 !
 ||unagi.amazon.com^
 ||unagi-*.amazon.com^
@@ -126,7 +126,9 @@
 ||analytics.ninjakiwi.com^
 ||adobedtm.com^
 ||onezapp.com^
-||telemetry.api.bbci.co.uk ^
+||telemetry.api.bbci.co.uk^
+||sentry.prd.a.skygo.gdps.sky.com^
+||stat.mediahuman.com^
 ||ecsv2.roblox.com^
 ||metrics.roblox.com^
 ||client-telemetry.roblox.com^
@@ -232,8 +234,9 @@
 ||etales.ru^
 ||inceststory.net^
 ||hotrustars.com^
-||www.phoenix-marie.com^
+||phoenix-marie.com^
 ||all-celeb2.blogspot.com^
+||shima.donmai.us^
 @@||analytics.ionos.co.uk^
 @@||adjust.com^
 @@||click.discord.com^

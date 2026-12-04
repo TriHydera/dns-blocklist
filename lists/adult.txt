@@ -104,6 +104,8 @@
 ||etales.ru^
 ||inceststory.net^
 ||hotrustars.com^
-||www.phoenix-marie.com^
+||phoenix-marie.com^
 ||all-celeb2.blogspot.com^
 
+# Source: https://github.com/hagezi/dns-blocklists/issues/12406
+||shima.donmai.us^

@@ -3,4 +3,3 @@
 ||msedge.api.cdp.microsoft.com^
 ||settings-win.data.microsoft.com^
 ||geover.prod.do.dsp.mp.microsoft.com^
-

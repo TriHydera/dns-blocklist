@@ -5,7 +5,9 @@
 ||analytics.ninjakiwi.com^
 ||adobedtm.com^
 ||onezapp.com^
-||telemetry.api.bbci.co.uk ^
+||telemetry.api.bbci.co.uk^
+||sentry.prd.a.skygo.gdps.sky.com^
+||stat.mediahuman.com^
 
 # Roblox
 ||ecsv2.roblox.com^
