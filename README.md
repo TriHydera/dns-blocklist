@@ -34,6 +34,8 @@ Find the sources in the `lists` folder or click on the link
 
 - [Google APIs](./lists/google-apis.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fgoogle-apis.txt?style=plastic)
 
+- [Google Extra](./lists/google-extra.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fgoogle-extra.txt?style=plastic) - Not included in main list
+
 - [Microsoft](./lists/microsoft.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fmicrosoft.txt?style=plastic)
 
 - [Samsung](./lists/samsung.txt) ![GitHub file size in bytes](https://img.shields.io/github/size/TriHydera/dns-blocklist/lists%2Fsamsung.txt?style=plastic)

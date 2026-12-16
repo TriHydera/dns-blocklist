@@ -1,3 +1,6 @@
+# Location
+||location.services.mozilla.com^
+
 # Bloatware
 ||appcloud.mcafee.com^
 

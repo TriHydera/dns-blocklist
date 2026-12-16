@@ -8,13 +8,14 @@
 
 # Amazon (Services)
 ||eu-api-alexa.amazon.co.uk^
-||eu-bob-dispatch-prod-alexa.amazon.co.uk^
 
 ||minerva.devices.a2z.com^
 
 ||mas-ext-*.amazon.com^
 
 # Alexa
+||eu-bob-dispatch-prod-alexa.amazon.co.uk^
+
 ||alexa.amazon.co.uk^
 ||alexa.amazon.com^
 ||amazonalexa.com^

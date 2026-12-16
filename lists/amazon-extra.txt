@@ -1,18 +1,37 @@
+! Title: Amazon Extra
+! Description: A list of extra Amazon domains that are not included on main list
+! Home: https://github.com/TriHydera/dns-blocklist
+! License: https://github.com/TriHydera/dns-blocklist/blob/master/LICENSE
+
 # Amazon/Alexa/FireTV
 ||andr-25-aftkmst12-641002610.api.amazonvideo.com^
+
 ||api.eu.amazonalexa.com^
+
 ||arcus-uswest.amazon.com^
 ||aviary.amazon.*^
 ||avs-alexa-19-eu.amazon.com^
 ||dcape-na.amazon.com^
 ||dp-gw-na.amazon.com^
 ||mads-*.amazon.com^
+||mas-*.amazon.com^
 ||mas-ext-*.amazon.com^
-||o2r2hew432.execute-api.us-east-1.amazonaws.com^
-||prod.amazoncrl.com^
+||arcus-uswest.amazon.com^
 ||appstore-tv-prod-na.amazon.com^
 ||dp-discovery-na-ext.amazon.com^
 ||todo-ta-g7g.amazon.com^
+||juggler-eu.amazon.com^
+
+||o2r2hew432.execute-api.us-east-1.amazonaws.com^
+||kraken-measurements.s3-external-1.amazonaws.com^
+||cognito-identity.us-east-1.amazonaws.com^
+||kinesis.us-east-1.amazonaws.com^
+||kms.eu-west-1.amazonaws.com^
+||device-messaging-na.amazon.com^
+
+||cf.bfbdc3ca1-frontier.amazon.co.uk^
+
+||prod.amazoncrl.com^
 
 # https://github.com/Perflyst/PiHoleBlocklist/issues/136
 ||msh.amazon.co.uk^

@@ -2,18 +2,18 @@
 ! Description: Blocks a few Big Tech domains and some other junk.
 ! Home: https://github.com/TriHydera/dns-blocklist
 ! License: https://github.com/TriHydera/dns-blocklist/blob/master/LICENSE
-! Last modified: Fri Dec 04 2026
+! Last modified: Wed Dec 16 2026
 | Expires: 14 days
-! Count: 244
+! Count: 249
 !
 ||unagi.amazon.com^
 ||unagi-*.amazon.com^
 ||amazonsilk.com^
 @@||aax-eu-zaz.amazon.co.uk^
 ||eu-api-alexa.amazon.co.uk^
-||eu-bob-dispatch-prod-alexa.amazon.co.uk^
 ||minerva.devices.a2z.com^
 ||mas-ext-*.amazon.com^
+||eu-bob-dispatch-prod-alexa.amazon.co.uk^
 ||alexa.amazon.co.uk^
 ||alexa.amazon.com^
 ||amazonalexa.com^
@@ -35,6 +35,10 @@
 ||track.prod-na.turntable.sonic.advertising.amazon.dev^
 ||crashlytics.com^
 ||metric.gstatic.com^
+||beacons.gcp.gvt2.com^
+||beacons.gvt2.com^
+||beacons5.gvt3.com^
+||firebaselogging-pa.googleapis.com^
 ||googlesyndication.com^
 ||doubleclick.net^
 @@||s.youtube.com^ # For YT history
@@ -114,6 +118,7 @@
 ||.uc^
 ||.uz^
 ||.ae^
+||location.services.mozilla.com^
 ||appcloud.mcafee.com^
 ||dotdigital-pages.com^
 ||qq.com^

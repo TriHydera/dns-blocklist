@@ -1,0 +1,11 @@
+! Title: Google Extra
+! Description: A list of extra Google domains that are not included on main list
+! Home: https://github.com/TriHydera/dns-blocklist
+! License: https://github.com/TriHydera/dns-blocklist/blob/master/LICENSE
+
+||reminders-pa.googleapis.com^
+||phonedeviceverification-pa.googleapis.com^
+||securitydomain-pa.googleapis.com^
+||nearbysharing-pa.googleapis.com^
+||lamssettings-pa.googleapis.com^
+||people-pa.googleapis.com^
